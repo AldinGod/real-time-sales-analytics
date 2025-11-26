@@ -3,6 +3,7 @@ This project demonstrates a real-time data processing pipeline using Apache Kafk
 The system streams fake sales events, enriches them with dimension data (users, products), and calculates real-time KPIs.
 
 🚀 Features
+
 ✔️ Real-time ingestion
     A Python Kafka producer sends continuous fake sales events into a Kafka topic.
     

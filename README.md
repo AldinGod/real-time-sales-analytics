@@ -5,19 +5,23 @@ The system streams fake sales events, enriches them with dimension data (users, 
 🚀 Features
 ✔️ Real-time ingestion
     A Python Kafka producer sends continuous fake sales events into a Kafka topic.
+    
 ✔️ Structured Streaming processing (Spark)
     Reads events from Kafka in real time
     Parses JSON events
     Converts raw Kafka messages into structured columns
+    
 ✔️ Data enrichment
 Broadcast joins with static Parquet dimension tables:
     dim_users.parquet
     dim_products.parquet
+    
 ✔️ Real-time KPIs
 Spark calculates live metrics:
     Sales per minute
     Revenue by user segment (premium, standard, basic)
     Uses window functions and watermarking
+    
 All KPI results are streamed live to the console.
 
 2. Spark Streaming Jobs
